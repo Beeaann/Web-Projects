@@ -1,13 +1,17 @@
-<p align="center">My Web Projects Repository (OLD)</p>
-Welcome to my GitHub repository showcasing my various Web projects! This repository serves as a comprehensive portfolio of my work, highlighting my skills, creativity, and dedication to different areas of interest. Each project demonstrates my growth as a developer and my passion for continuous learning.
+# Web-Projects
 
-**Python Projects**
-1. **Weather App**:
-   It is a straightforward weather app created using JavaScript, HTML, and CSS. Its simplicity shines through as it provides you with the essential weather information you need: temperature, wind speed, and humidity.  The weather data is pulled from an "[openweathermap](https://openweathermap.org/api)" API.
-   GitHub Link: [Project 1](https://github.com/Beeaann/Web-Projects/tree/main/WeatherProject)
-![Weather App Image](https://github.com/Beeaann/Web-Projects/blob/main/WeatherProject/images/example1.png)
+Small browser apps I built in 2023 while learning HTML, CSS and JavaScript. No frameworks and no build step: open `index.html` to run either one.
 
-2. **To-Do List**:
-   The to-do list app is a user-friendly and efficient tool that helps you stay organized and manage your tasks effortlessly. With this app, you can enter the tasks you need to complete and choose to mark them as done or    delete them when necessary. The app ensures that your tasks are saved in local storage, allowing you to access them even if you close the app. The interface is designed for easy navigation, making it  simple to review and update your task list.
-   GitHub Link: [Project 2](https://github.com/Beeaann/Web-Projects/tree/main/To-Do%20List)
-![To-Do List Image](https://github.com/Beeaann/Web-Projects/blob/main/To-Do%20List/images/example.png)
+My current work is on [my profile](https://github.com/Beeaann).
+
+## [Weather app](WeatherProject)
+
+Search for a city to see its temperature, humidity and wind speed, from the [OpenWeatherMap API](https://openweathermap.org/api). To run it, put your own free API key in `WeatherProject/index.html`.
+
+![Weather app showing a city's temperature, humidity and wind speed](WeatherProject/images/example1.png)
+
+## [To-do list](To-Do%20List)
+
+Add tasks, tick them off or delete them. They're saved in the browser, so they're still there after you close the tab.
+
+![To-do list with a few tasks](To-Do%20List/images/example.png)
